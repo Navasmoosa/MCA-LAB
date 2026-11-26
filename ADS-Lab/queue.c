@@ -59,6 +59,7 @@
                   {
                     printf("%d",queue[i]);
                   }
+              printf("\n");
               }
       }
          else if(ch==4)/*Exit*/
