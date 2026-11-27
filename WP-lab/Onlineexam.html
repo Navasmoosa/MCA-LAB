@@ -1,0 +1,94 @@
+<html>
+<head><title>Online Exam</title></head>
+<body bgcolor="skyblue">
+	<center>
+		<h1><b>ONLINE EXAM</b></h1>
+	</center>
+	<br><br>
+	<form name="exam" onsubmit="return Submit()" method="get" >
+		<label>Enter your name: </label>
+		<input type="text" name="name" value="name">
+		<br><br>
+		<label>Register No: </label>
+		<input type="number" name="regno" value="regno">
+		<br><br>
+		<label>Date: </label>
+		<input type="date" name="date" value="date">
+		<br><br>
+		<center>
+			<h4><b>QUESTIONS</b></h4>
+			<h6><b>Attend all the questions</b></h6>
+		</center>
+		<br><br>
+		
+		1.What does HTML stand for?
+		<br><br>
+		<input type="radio" name="q1"  value="a1">Hyper Text Markup Language
+		<input type="radio" name=q1"  value="a2">Hyper Text Machine Language
+		<input type="radio" name="q1"  value="a">Simple Markup Language
+		<br><br>
+		2.How many heading tags are available in HTML?
+		<br><br>
+		<input type="radio" name="q2" value="A">6
+		<input type="radio" name="q2" value="B">4
+		<input type="radio" name="q2"value="C">3
+		<br><br>
+		3.What is the difference between opening and closing tags?
+		<br><br>
+		<input type="radio" name="q3" value="A">Both have slash
+		<input type="radio" name="q3" value="B">Closing tag has a slash
+		<input type="radio" name="q3" value="C">There is no difference
+		<br><br>
+		4.Which tag is used to create a hyperlink?
+		<br><br>
+		<input type="radio" name="q4" value="A">&lt;a&gt;
+		<input type="radio" name="q4" value="B">&lt;p&gt;
+		<input type="radio" name="q4" value="C">&lt;h1&gt;
+		<br><br>
+		5.Which tag is used to insert an image?
+		<br><br>
+		<input type="radio" name="q5" value="A">&lt;img&gt;
+		<input type="radio" name="q5" value="B">&lt;table&gt;
+		<input type="radio" name="q5" value="C">&lt;body&gt;
+		<br><br>
+		
+		<center>
+			<input type="submit" value="Submit">
+			<input type="reset" value="Reset">
+		</center>
+
+	</form>
+	<script>
+function Submit(){
+	if(document.exam.name.value=="" || document.exam.name.value==null){
+		alert("Name can't be blank");
+		return false;
+		}
+	if(document.exam.regno.value=="" || document.exam.regno.value==null){
+		alert("Register no can't be blank");
+		return false;
+		}
+		var m=0;
+		if(document.exam.q1.value=="A"){
+			m=m+1;
+			}
+		if(document.exam.q2.value=="A"){
+			m=m+1;
+			}
+		if(document.exam.q3.value=="B"){
+			m=m+1;
+			}
+		if(document.exam.q4.value=="A"){
+			m=m+1;
+			}
+		if (document.exam.q5.value=="A"){
+			m=m+1;
+			alert("Thank you for attending the exam. Your score is + m  =" out of 5);
+			return false;
+		}
+	}
+</script>
+
+
+</body>		
+</html>
