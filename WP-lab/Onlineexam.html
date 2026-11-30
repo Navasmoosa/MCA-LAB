@@ -5,15 +5,15 @@
 		<h1><b>ONLINE EXAM</b></h1>
 	</center>
 	<br><br>
-	<form name="exam" onsubmit="return Submit()" method="get" >
+	<form name="exam" onsubmit="return Submit1()">
 		<label>Enter your name: </label>
-		<input type="text" name="name" value="name">
+		<input type="text" name="name">
 		<br><br>
 		<label>Register No: </label>
-		<input type="number" name="regno" value="regno">
+		<input type="number" name="regno">
 		<br><br>
 		<label>Date: </label>
-		<input type="date" name="date" value="date">
+		<input type="date" name="date">
 		<br><br>
 		<center>
 			<h4><b>QUESTIONS</b></h4>
@@ -23,15 +23,15 @@
 		
 		1.What does HTML stand for?
 		<br><br>
-		<input type="radio" name="q1"  value="a1">Hyper Text Markup Language
-		<input type="radio" name=q1"  value="a2">Hyper Text Machine Language
-		<input type="radio" name="q1"  value="a">Simple Markup Language
+		<input type="radio" name="q1" value="a">Hyper Text Markup Language
+		<input type="radio" name=q1" value="b">Hyper Text Machine Language
+		<input type="radio" name="q1" value="c">Simple Markup Language
 		<br><br>
 		2.How many heading tags are available in HTML?
 		<br><br>
 		<input type="radio" name="q2" value="A">6
 		<input type="radio" name="q2" value="B">4
-		<input type="radio" name="q2"value="C">3
+		<input type="radio" name="q2" value="C">3
 		<br><br>
 		3.What is the difference between opening and closing tags?
 		<br><br>
@@ -59,7 +59,7 @@
 
 	</form>
 	<script>
-function Submit(){
+function Submit1(){
 	if(document.exam.name.value=="" || document.exam.name.value==null){
 		alert("Name can't be blank");
 		return false;
@@ -68,27 +68,26 @@ function Submit(){
 		alert("Register no can't be blank");
 		return false;
 		}
+		
 		var m=0;
-		if(document.exam.q1.value=="A"){
+		if(document.exam.q1.value=="a")
 			m=m+1;
-			}
-		if(document.exam.q2.value=="A"){
+			
+		if(document.exam.q2.value=="A")
 			m=m+1;
-			}
-		if(document.exam.q3.value=="B"){
+			
+		if(document.exam.q3.value=="B")
 			m=m+1;
-			}
-		if(document.exam.q4.value=="A"){
+			
+		if(document.exam.q4.value=="A")
 			m=m+1;
-			}
-		if (document.exam.q5.value=="A"){
+			
+		if (document.exam.q5.value=="A")
 			m=m+1;
-			alert("Thank you for attending the exam. Your score is + m  =" out of 5);
+			alert("Thank you for attending the exam. Your score is "+ m + " out of 5");
 			return false;
-		}
 	}
 </script>
-
 
 </body>		
 </html>
